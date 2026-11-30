@@ -1,5 +1,7 @@
 # AI 会员对比（AI Plans）
 
+> **已迁移。** 本项目已并入 [AI 年鉴](https://github.com/LynShen-Team/ai-almanac)（`plans/` 目录），网站 https://lynshen-team.github.io/ai-almanac/plans/zh/ 。本仓库已归档，不再更新。
+
 **面向个人的 AI 会员套餐开放数据：ChatGPT、Claude、Gemini、Grok、Perplexity、Cursor、GitHub Copilot、Kimi、通义/百炼、智谱、MiniMax 等的价格、包含模型和用量额度，每一项都链接到厂商官网。**
 
 [English](README.md) · 网站：**https://lynshen-team.github.io/ai-plans/zh/**

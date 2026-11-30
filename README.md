@@ -1,5 +1,7 @@
 # AI Plans
 
+> **Moved.** This project is now part of [AI Almanac](https://github.com/LynShen-Team/ai-almanac) (`plans/`), site https://lynshen-team.github.io/ai-almanac/plans/ . This repository is archived and no longer updated.
+
 **Prices, included models and usage limits of consumer AI subscriptions — ChatGPT, Claude, Gemini, Grok, Perplexity, Cursor, GitHub Copilot, Kimi, Doubao, Qwen and more — as an open dataset, each value linked to the vendor’s own page.**
 
 [中文说明](README.zh-CN.md) · Website: **https://lynshen-team.github.io/ai-plans/** ([中文](https://lynshen-team.github.io/ai-plans/zh/))

@@ -202,7 +202,7 @@ async function main() {
   writeFileSync(join(DIST, 'v1', 'plans.csv'), toCsv(plans));
   cpSync(join(ROOT, 'schema', 'plans.schema.json'), join(DIST, 'v1', 'plans.schema.json'));
   cpSync(join(ROOT, 'schema', 'vendor.schema.json'), join(DIST, 'v1', 'vendor.schema.json'));
-  renderSite({ dataset, dist: DIST, siteUrl: SITE_URL, repoUrl: REPO_URL });
+  await renderSite({ dataset, dist: DIST, siteUrl: SITE_URL, repoUrl: REPO_URL });
   console.log(`built: ${vendorList.length} vendors, ${plans.length} plans → dist/`);
 }
 
